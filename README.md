@@ -9,11 +9,14 @@ Bu proje, müşterileri RFM (Recency, Frequency, Monetary) metriklerine göre 5x
 ## 🚀 Kurulum ve Çalıştırma
 
 # Bağımlılıkları yükle
+
 npm install
 
 # Geliştirme sunucusunu başlat
+
 npm run dev
-```
+
+````
 
 Tarayıcıda http://localhost:3000 adresini açın.
 
@@ -35,7 +38,7 @@ Tarayıcıda http://localhost:3000 adresini açın.
   "frequency": 12,
   "monetary": 2500
 }
-```
+````
 
 RFM skorları (`frequency_score`, `monetary_score`) uygulama tarafından yüzdelik dilimlerine göre otomatik hesaplanır (1-5 arası).
 
@@ -76,6 +79,7 @@ rfm-segmentasyonn/
 │   ├── api/selected-ids/route.ts    # API endpoint
 │   └── page.tsx                     # Ana sayfa
 ├── components/
+│   ├── FilterInput.tsx              # Filtre Input
 │   ├── FilterPanel.tsx              # Filtreler
 │   ├── Grid.tsx                     # 5x5 grid
 │   ├── GridCell.tsx                 # Grid hücreleri
@@ -85,6 +89,5 @@ rfm-segmentasyonn/
 │   └── rfmScoring.ts                # Skorlama algoritması
 ├── public/
 │   └── data.json                    # Müşteri verisi
-└── scripts/
-    └── generateData.js              # Veri oluşturma
+
 ```
