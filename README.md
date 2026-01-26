@@ -91,3 +91,8 @@ rfm-segmentasyonn/
 │   └── data.json                    # Müşteri verisi
 
 ```
+
+## Demo
+
+- https://rfm-segmentasyon.vercel.app/
+
